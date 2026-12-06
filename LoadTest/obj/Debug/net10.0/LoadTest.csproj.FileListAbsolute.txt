@@ -1,0 +1,15 @@
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\bin\Debug\net10.0\LoadTest.exe
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\bin\Debug\net10.0\LoadTest.deps.json
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\bin\Debug\net10.0\LoadTest.runtimeconfig.json
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\bin\Debug\net10.0\LoadTest.dll
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\bin\Debug\net10.0\LoadTest.pdb
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.AssemblyInfoInputs.cache
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.AssemblyInfo.cs
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.csproj.CoreCompileInputs.cache
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.dll
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\refint\LoadTest.dll
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.pdb
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.genruntimeconfig.cache
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\ref\LoadTest.dll
+C:\Users\ПК\Downloads\zoo-pr8\src\LoadTest\obj\Debug\net10.0\LoadTest.csproj.Up2Date
